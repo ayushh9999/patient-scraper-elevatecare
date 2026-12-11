@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+patients.csv
+patients_data.csv
+patient_summaries.xlsx
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+.pytest_cache/

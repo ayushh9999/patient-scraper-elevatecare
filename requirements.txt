@@ -1,0 +1,10 @@
+playwright>=1.50,<2
+langchain-core>=1.8.2,<2
+langchain-groq>=1.2.1,<2
+openpyxl>=3.1,<4
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+pandas>=2.0,<3
+mcp>=1.12,<2
+duckdb>=1.1,<2
+groq>=0.11,<1
